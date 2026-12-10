@@ -1,0 +1,1833 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)https://www.bkash.com/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Welcome | Omni Channel</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <script src="./purify.min.js.download" integrity="sha512-JatFEe90fJU2nrgf27fUz2hWRvdYrSlTEV8esFuqCtfiqWN8phkS1fUl/xCfYyrLDQcNf3YyS0V9hG7U4RHNmQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>(function () { var l = document.createElement('link'); l.rel = 'stylesheet'; l.type = 'text/css'; l.href = 'https://livechat-dashboard.bkash.com/omnichannel-file/omnichannel-client/css/revechat.min.css?local-test=20261124'; document.getElementsByTagName('head')[0].appendChild(l); })();</script><link rel="stylesheet" type="text/css" href="./revechat.min.css">
+<script src="./dexie.min.js.download"></script>
+<script src="./flatpickr.js.download"></script>
+<link rel="stylesheet" href="./flatpickr.min.css">
+<link href="./google-font-livechat.css" rel="stylesheet">
+
+   
+
+<style id="bk-media-inline-styles" type="text/css">#reve-chat-widget-body .bk-media-video{display:inline-block!important;position:relative!important;isolation:isolate!important;max-width:75%!important;box-sizing:border-box!important;border-radius:14px!important;overflow:hidden!important;line-height:0!important}
+#reve-chat-widget-body .bk-media-video.bk-media-incoming{}
+#reve-chat-widget-body .bk-media-video.bk-media-outgoing,#reve-chat-widget-body .bk-media-video.bk-media-bot{}
+#reve-chat-widget-body .bk-media-video .bk-media-video-el{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;border-radius:12px!important;background:#000!important}
+#reve-chat-widget-body .bk-media-video .bk-media-video-caption{}
+#reve-chat-widget-body #chat_message_area video::-webkit-media-controls,#reve-chat-widget-body #chat_message_area video::-webkit-media-controls-enclosure,#reve-chat-widget-body #chat_message_area video::-webkit-media-controls-panel{display:none!important;-webkit-appearance:none!important}
+#reve-chat-widget-body .bk-media-video .bk-media-play-overlay{}
+#reve-chat-widget-body .bk-media-video.playing .bk-media-play-overlay{display:none!important}
+#reve-chat-widget-body .bk-media-video .bk-media-play-btn{}
+#reve-chat-widget-body .bk-media-video .bk-media-play-btn::before{}
+#reve-chat-widget-body .bk-media-video .bk-media-vcontrols{position:absolute!important;left:4px!important;right:4px!important;bottom:4px!important;display:none!important;align-items:center!important;gap:8px!important;padding:6px 10px!important;border-radius:0 0 10px 10px!important;background:linear-gradient(transparent,rgba(0,0,0,.55))!important;z-index:3!important;line-height:1!important;transition:opacity .25s ease!important}
+#reve-chat-widget-body .bk-media-video.playing .bk-media-vcontrols{display:flex!important}
+#reve-chat-widget-body .bk-media-video.playing:not(:hover) .bk-media-vcontrols{opacity:0!important}
+#reve-chat-widget-body .bk-media-video .bk-media-vcontrols button{flex:0 0 auto!important;width:22px!important;height:22px!important;padding:0!important;margin:0!important;border:none!important;background:transparent!important;cursor:pointer!important;background-repeat:no-repeat!important;background-position:center!important;background-size:18px 18px!important}
+#reve-chat-widget-body .bk-media-video .bk-media-vc-playpause{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E")!important}
+#reve-chat-widget-body .bk-media-video.playing .bk-media-vc-playpause{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M6 5h4v14H6zM14 5h4v14h-4z'/%3E%3C/svg%3E")!important}
+#reve-chat-widget-body .bk-media-video .bk-media-vc-mute{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3z'/%3E%3C/svg%3E")!important}
+#reve-chat-widget-body .bk-media-video .bk-media-vc-fullscreen{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3'/%3E%3C/svg%3E")!important}
+#reve-chat-widget-body .bk-media-video .bk-media-vc-progress{flex:1 1 auto!important;height:4px!important;border-radius:2px!important;background:rgba(255,255,255,.35)!important;cursor:pointer!important;position:relative!important}
+#reve-chat-widget-body .bk-media-video .bk-media-vc-fill{position:absolute!important;left:0!important;top:0!important;bottom:0!important;width:0!important;background:#e2136e!important;border-radius:2px!important}
+#reve-chat-widget-body .bk-media-file{}
+#reve-chat-widget-body .bk-media-file.bk-media-outgoing,#reve-chat-widget-body .bk-media-file.bk-media-bot{}
+#reve-chat-widget-body .bk-media-file.bk-media-incoming{}
+#reve-chat-widget-body .bk-media-file .bk-media-file-inner{}
+#reve-chat-widget-body .bk-media-file.bk-media-incoming .bk-media-file-inner{}
+#reve-chat-widget-body .bk-media-file .bk-media-file-icon{}
+#reve-chat-widget-body .bk-media-file .bk-media-file-meta{display:flex!important;flex-direction:column!important;flex:1 1 auto!important;min-width:0!important;overflow:hidden!important}
+#reve-chat-widget-body .bk-media-file .bk-media-file-name{}
+#reve-chat-widget-body .bk-media-file .bk-media-file-size{font-size:12px!important;color:#6b7280!important;margin-top:2px!important}
+#reve-chat-widget-body .bk-media-file .bk-media-file-download{flex:0 0 22px!important;width:22px!important;height:22px!important;background-repeat:no-repeat!important;background-position:center!important;background-size:18px 18px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12'/%3E%3Cpath d='M7 11l5 5 5-5'/%3E%3Cpath d='M5 20h14'/%3E%3C/svg%3E")!important}</style><style id="bk-confirm-modal-styles" type="text/css">#bk-confirm-backdrop{}#bk-confirm-backdrop.bk-open{}#bk-confirm-card{}#bk-confirm-backdrop.bk-open #bk-confirm-card{}.bk-confirm-icon{}.bk-confirm-icon img{}.bk-confirm-title{}.bk-confirm-subtitle{}.bk-confirm-btn{}.bk-confirm-btn+.bk-confirm-btn{}.bk-confirm-primary{}.bk-confirm-primary:hover{}.bk-confirm-secondary{}.bk-confirm-secondary:hover{}.bk-confirm-btn:focus-visible{}</style></head>
+
+<body>
+
+
+    <!-- Start Bot Design  -->
+
+    <div id="incomingTextMessage" style="display:none;">
+
+        <div class="second-chat-message"> <i class="icon icon_profile_1" style="background: url('https://file.revechat.com/bot/avatar/BOT-Avatar-5.png');float: left;">
+
+            </i>
+
+            <div class="msgbox secondbox" sender_name="Cheng" style="background: rgb(255, 255, 255);"> <i class="icon-caret-left" style="color:#ffffff"></i>
+
+                <div>
+
+                    <p style="margin-top: 0;word-wrap: break-word;white-space: pre-wrap;">Hi, Thanks for visiting us
+
+                        again. Hope you are doing great. How may I help you today?</p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="chat-contact-question-div" style="float: left;width: 100%">
+                <input class="input chat-contact-question" maxlength="20" placeholder="Phone" name="phone" type="text">
+                <input type="button" class="chat-contact-question-send" name="send-phone" value="Send">
+            </div>
+
+            <div style="clear: both;"></div>
+
+
+
+            <div style="clear:both"></div>
+
+        </div><span class="right-message-time"></span>
+
+    </div>
+
+    <div id="incomingTextCombinedMessage" style="display:none;">
+        <div class="second-chat-message" style="padding-left: 0 !important;">
+            <div>
+                <div>
+                    <p style="margin-top: 0;word-wrap: break-word;white-space: pre-wrap;"></p>
+                </div>
+            </div>
+        </div>
+        <span class="right-message-time" style="display: none;"></span>
+    </div>
+
+
+
+
+
+
+
+    <div id="botCarouselElement" class="botcart-carousel" style="display: none">
+
+        <div class="carousel-elements"> </div><button class="navigation nav-left" id="nav-left"><i class="icon-caret-left" aria-hidden="true"></i></button> <button class="navigation nav-right" id="nav-right"><i class="icon-caret-right" aria-hidden="true"></i></button>
+
+    </div>
+
+
+
+    <div id="carouselElement" class="msgbox secondbox message agent card" style="display: none; background: rgb(255, 255, 255);">
+
+        <h2>Pizza Diavola 14$</h2> <span>Spicy salami, mozzarella and red peppers.</span>
+
+        <div class="button"><a href="https://www.bkash.com/">Choose it</a></div>
+
+    </div>
+
+
+
+    <a id="quickReplyElement" class="button-option" style="display: none">Small</a>
+
+
+    <!-- END Bot Design  -->
+
+
+
+
+    <!-- this tag will be used for MSIE  -->
+    <bgsound id="sound">
+    <!-- html5 audio supporting browsers will use this player -->
+    <audio id="player">
+        <source src="https://livechat-dashboard.bkash.com/omnichannel-file/omnichannel-client/portal/sound/cellphone_ring_tone_2.mp3" type="audio/mpeg">
+
+        <!--    <source src="https://static.revechat.com/client/sound/notify.ogg" type="audio/ogg">-->
+        <!--    <source src="https://static.revechat.com/client/sound/notify.wav" type="audio/wav">-->
+    </audio>
+
+    <!-- an <object> element will be injected here dynamically -->
+    <div id="swfPlayer">
+
+    </div>
+
+
+    <div id="eye-catcher-holder" style="display: none;"></div>
+
+    <div id="trigger-message-box" class="trigger-message-box" style="display: none;">
+
+    </div>
+
+    <div id="dummyForDefocus"></div>
+
+
+    <!-- chat widget banner -->
+    <div id="reve-chat-widget-header" class="animated slideInUp" style="display: block;">
+        <div>
+            <img class="custom-banner-img color-outline" tabindex="0" alt="custom-banner-img" src="./063dc0e2-6749-4f44-9e24-d6a9d57f74f4.png">
+        </div>
+    </div>
+
+    <!-- chat widget -->
+    <div id="reve-chat-widget-body" style="bottom: 0px; display: none;" class="animated slideInUp light-theme-widget-body bot-new-ui">
+                <div class="chat-main chat-window" style="margin-top: -3px; clear: both;" id="visitor-chat-window">
+
+                    <!-- Bot initial welcome screen hero (shown only via .bot-initial-screen) -->
+                    <div class="bot-welcome-hero" style="display:none;">
+                        <div class="bot-welcome-hero-bar">
+                            <span class="bot-welcome-hero-brand">
+                                <span class="bot-welcome-hero-wordmark">bKash</span>
+                                <img class="bot-welcome-hero-logo" src="./bkash-logo-with-text.svg" alt="bKash">
+                            </span>
+                            <div style="display: flex; align-items: center; ">
+                                <div class="icons chat-close-button bot-welcome-hero-close">
+                                    <a class="tooltips">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                            <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                        <span>Close Chat</span>
+                                    </a>
+                                </div>
+                                <div class="icons minimize_button bot-welcome-hero-minimize">
+                                    <a class="tooltips">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                            <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                        <span style="display: none;">Minimize</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="bot-welcome-hero-greeting">Hello there!</p>
+                        <h2 class="bot-welcome-hero-title">How can we assist you today?</h2>
+                    </div>
+                    <!-- /Bot initial welcome screen hero -->
+
+                    <div class="chat-window-header light-theme-window-header" style="background: rgb(223, 18, 109); cursor: move;">
+
+                        <div class="right-chat-window-header  queue-window" style="display: none; align-items: center;">
+                             <img class="right-chat-window-header-logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iMjIiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0zMS4zMzg0IDI0LjQxODRMMTguNTIzOSAyMi4zNjY3TDIwLjIyMjcgMzAuMTY4NUwzMS4zMzg0IDI0LjQxODRaIiBmaWxsPSIjRDEyMDUzIi8+CjxwYXRoIGQ9Ik0zMS4zMzggMjQuNDE4NEwyMS42ODE4IDEwLjcxMDlMMTguNTI1OSAyMi4zNjkyTDMxLjMzOCAyNC40MTg0WiIgZmlsbD0iI0RGMTI2RCIvPgo8cGF0aCBkPSJNMTguMjI2NiAyMi4yMTEyTDguMTA4ODkgOUwyMS4zNTg0IDEwLjYxNzFMMTguMjI2NiAyMi4yMTEyWiIgZmlsbD0iI0QxMjA1MyIvPgo8cGF0aCBkPSJNMTMuNjE4MyAxNi42OTA2TDggMTEuMjgxMkg5LjQ3ODg4TDEzLjYxODMgMTYuNjkwNloiIGZpbGw9IiM5RTE2MzgiLz4KPHBhdGggZD0iTTM0LjA3MTQgMTcuNzU0OUwzMS42OTM2IDI0LjM0NDRMMjcuODM5NCAxOC44OThMMzQuMDcxNCAxNy43NTQ5WiIgZmlsbD0iI0QxMjA1MyIvPgo8cGF0aCBkPSJNMjEuNzE4MyAyOS43NzM1TDMxLjA0ODIgMjUuOTQ0MkwzMS40Mzk3IDI0LjcyNzFMMjEuNzE4MyAyOS43NzM1WiIgZmlsbD0iI0RGMTI2RCIvPgo8cGF0aCBkPSJNMTQuMjU2MyAzN0wxOC4yNTMyIDIyLjY3NTNMMjAuMjgwNiAzMS45OTU1TDE0LjI1NjMgMzdaIiBmaWxsPSIjOUUxNjM4Ii8+CjxwYXRoIGQ9Ik0zNC40NDM1IDE3LjgwNjZMMzMuNDYyNCAyMC41Mjc0TDM3LjAwMDEgMjAuNDY4MUwzNC40NDM1IDE3LjgwNjZaIiBmaWxsPSIjREYxMjZEIi8+Cjwvc3ZnPgo=" alt="bKash" style="filter: none">
+                            <p class="chatWindowText previewText" id="chatWindowTextOffline" style="display: none;">bKash Limited</p>
+                            <div class="icons chat-close-button bot-welcome-hero-close">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                        <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span>Close Chat</span>
+                                </a>
+                            </div>
+                            <div class="icons minimize_button" style="padding-right: 5px; align-items: center !important;">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                        <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span style="display: none;">Minimize</span>
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <!--
+                        start voice/video chat control panel
+                    -->
+
+                        <div id="voice-panel-module" style="">
+
+                            <div class="voice-call-div">
+
+                                <!--top bar agent info section added-->
+                                <div class="agent-info-wrapper">
+                                    <!-- bk: avatar removed — it was 60px + a 38px box-shadow, so it trailed
+                                     below the slim header. The header logo is drawn via
+                                     .agent-info-wrapper::before in the inline <style> above. REVERT before commit.
+                                <div class='agent-profile-img'>
+                                </div>
+                                <div class="agent-profile-img-modern" style="display: none;">
+                                    <div class="profile-img-content">
+                                        <div class="shadow-one"></div>
+                                        <div class="shadow-two"></div>
+                                        <div class="profile-img"></div>
+                                        <span></span>
+                                    </div>
+                                </div>
+                                -->
+                                    <!-- Modern theme's profile picture end -->
+
+                                    <div class="agent-info-text">
+                                        <p class="support-agent-name">bKash Limited</p>
+                                        <!--<span class="support-agent-designation"></span>-->
+
+
+                                        <ul class="topbar-icon-list" style="display: none;">
+
+                                        </ul>
+                                    </div>
+                                    <div class="company-logo-img" style="display: none;">
+                                        <!-- <img src="../images/company-logo.png" alt="company-logo" /> -->
+                                    </div>
+
+                                    <div class="right-chat-window-header" id="chat-window-background2">
+                                        <p id="chatWindowHeaderText2" class="previewText" style="color: rgb(255, 255, 255); display: none;">bKash Limited</p>
+                                        <!--chat close icon added with tooltips-->
+                                        <div class="icons bot-close-button">
+                                            <a class="tooltips">
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                                    <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                    <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                </svg>
+                                                <span>Close Chat</span>
+                                            </a>
+                                        </div>
+                                        <div class="icons minimize_button" style="padding-right: 5px">
+
+                                            <a class="tooltips">
+                                                </a><a class="tooltips">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                                        <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                    </svg>
+                                                    <span style="display: none;">Close Chat</span>
+                                                </a>
+                                                <span style="display: none;"></span>
+                                            
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> <!-- -->
+
+                    </div>
+
+                    <!--changed the height in inline style-->
+
+                    <!--  voice/video call start-->
+                    <div class="voice-video-call-container">
+                        <div class="camera-control">
+                            <a href="https://www.bkash.com/#" class="rotate-camera" style=""><i class="icon-camera_rotate"></i></a>
+                            <span id="statusText" class="status-text"></span>
+                            <span id="timeDisplay" class="display-time"><i class="icon-clock2"></i> 00:00:00</span>
+                        </div>
+
+                        <ul class="voice-call-avatar-wrapper" style="display: none;">
+                            <li>
+                                <img src="./audio-call-avatar.png" alt="list-img">
+                            </li>
+                            <li>
+                                <span class="icon-uniE762"></span>
+                                <span class="icon-tab"></span>
+                            </li>
+                            <li>
+                                <img src="./audio-call-avatar.png" alt="list-img">
+                            </li>
+                        </ul>
+                        <ul class="video-call-avatar-wrapper" style="display: none;">
+                            <li>
+                                <span class="icon-video_mute"></span>
+                                <span>Customer Service Representative camera is unavailable</span>
+                            </li>
+                        </ul>
+                        <ul class="screen-share-avatar-wrapper" style="display: none;">
+                            <li>
+                                <span class="icon-screen-sharing"></span>
+                                <span>Screen Sharing is Running</span>
+                            </li>
+                        </ul>
+
+                        <video id="remoteVideoPlayer" autoplay="" playsinline="" class="remote-video-player"></video>
+
+                        <div class="local-video-player call-sender-viedo-wrapper">
+                            <img src="./audio-call-avatar.png" alt="list-img" style="display: none;">
+                            <video id="localVideoPlayer" autoplay="" playsinline="true"></video>
+                        </div>
+
+                        <div class="control-panle-of-video">
+                            <ul>
+
+                                <li id="screenShareButtonInternal" class="screenShareButton" style="display: none;"><a href="https://www.bkash.com/#" class="active"><i aria-hidden="true" class="icon-screen-sharing"></i></a></li>
+
+                                <li class="volumn-button-container" style="display: none;">
+                                    <div class="call-volume-slider-warrper" style="display: none;">
+                                        <div class="volumn-slider" style="display: none;"></div>
+                                        <input class="input-range" orient="vertical" type="range" step="0.1" value="1" min="0" max="1">
+                                    </div>
+                                    <a href="https://www.bkash.com/#" class="volumn-button"><i id="remoteAudioSoundButton" aria-hidden="true" class="icon-speaker_v"></i></a>
+                                </li>
+
+                                <li><a href="https://www.bkash.com/#" id="muteUnmuteButton"><i aria-hidden="true" class="icon-audio"></i></a>
+                                </li>
+                                <li style="">
+                                    <a href="https://www.bkash.com/#" title="Video Call" id="enableDisableVideo"><i aria-hidden="true" class="icon-video"></i></a>
+                                </li>
+                                <li>
+                                    <a style="" id="cancelButton" href="https://www.bkash.com/#" class="end-call" title="End call">
+                                        <i aria-hidden="true" class="icon-receiver"></i>
+                                    </a>
+                                    <a style="display: none;" id="endButton" href="https://www.bkash.com/#" class="end-call" title="End call">
+                                        <i aria-hidden="true" class="icon-receiver"></i>
+                                    </a>
+                                </li>
+                                <li style="display: none;">
+                                    <a id="chat-on-off" href="https://www.bkash.com/#" title="Chat" class="chat-on-off"><i aria-hidden="true" class="icon-chat1"></i></a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!--  voice/video call end-->
+
+
+                    <div class="chat-form-info enabled-agent-profile" style="overflow: auto;">
+                        <div class="otp-wrapper" style="display: none;">
+                            <div class="verify-number-card-wrapper">
+                                <div class="otp-modal-close"><i class="ph ph-x">x</i></div>
+                                <img id="otp-sending-image" alt="">
+                                <h2 class="title">Verify your number</h2>
+                                <p class="text">
+                                    Enter the verification code we sent to
+                                    <span class="otp-cc">316</span> <span class="otp-number">555-0116</span>
+                                </p>
+                                <div class="input-group">
+                                    <span><input type="number" class="input-field"></span>
+                                    <span><input type="number" class="input-field"></span>
+                                    <span><input type="number" class="input-field"></span>
+                                    <span><input type="number" class="input-field"></span>
+                                </div>
+                                <p class="incorrect-text" style="display: none; color:red;">Incorrect OTP</p>
+                                <div class="verify-status">
+                                    <h2 class="title">Didn’t receive code?</h2>
+                                    <p class="text otp-expired">You may request a new code in <span class="remaining-time">00:00</span></p>
+                                    <p class="text otp-request-again" style="display: none; text-decoration: underline; cursor: pointer;">Request code
+                                        again</p>
+                                </div>
+                                <button class="submit-btn" style="background: rgb(223, 18, 109); color: rgb(255, 255, 255);">Submit</button>
+                            </div>
+                        </div>
+                        <!--  chat send to email end-->
+
+                        <div class="send-email-wrapper" style="display:none">
+                            <p>Do you want to e-mail this conversation?</p>
+                            <div class="email-trans">
+                                <input tabindex="4002" type="email" placeholder="Email address" class="input color-outline" maxlength="40">
+                                <p>
+                                    <button tabindex="4003" class="submit-btn white-outline" type="button" style="background: rgb(223, 18, 109); color: rgb(255, 255, 255);">Send</button>
+                                    <a tabindex="4006" href="https://www.bkash.com/" class="color-outline">No, Thanks</a>
+                                </p>
+                            </div>
+                        </div>
+                        <!--   chat send to email end-->
+
+
+                        <div id="chat_message_area" class="chat_message_area" style="overflow:hidden;"><div></div><div id="" style="" class=" bot-message-seen-unseen-status" messageid="4a926b48-19f5-4050-b1a5-57179b42c3a3" deliverystatus="delivered" messagetype="bot">
+        <div class="second-chat-message" style="padding-left: 0 !important;">
+            <div>
+                <div>
+                    <div class="bk-combined-text"><img class="bk-combined-text-image" src="./greeting_all_time.svg" alt=""><div class="bk-combined-text-line">Hello, how can I help you?</div><div class="bk-combined-text-line">Welcome to bKash Customer Service</div></div>
+                </div>
+            </div>
+        </div>
+        <span class="right-message-time" style="display: none;">5:51 pm</span>
+    </div><div></div><div class=" bot-message-seen-unseen-status" messageid="93023510-6a32-4e4d-a0aa-dba9e9d941d2" deliverystatus="delivered" messagetype="bot"><div class="second-chat-message quick-replay-message-box"><i class="icon icon_profile_1" style="float: left;"></i><div class="msgbox secondbox" sender_name="Self Service Omnichannel BOT" send_time="5:51 pm" time_tooltip="Self Service Omnichannel BOT • 5:51 pm"><div><p style="margin-top: 0px; overflow-wrap: break-word; white-space: pre-wrap;">Please select your preferred language<br>অনুগ্রহ করে আপনার পছন্দের ভাষা নির্বাচন করুন </p><div id="quickReplyCarouselContainer" class="quickReplyCarouselContainer"><div><div id="quickReplyCarouselContainerElement" class="botcart-buttons" style="transform: translateX(0%);"><a id="" class="button-option color-outline" style="" tabindex="3">English</a><a id="" class="button-option color-outline" style="" tabindex="4">বাংলা</a></div></div></div></div></div><div style="clear: both;"></div></div><span class="right-message-time">5:51 pm</span></div><div id="top-spacer"></div></div>
+                        <!-- Start Bot Design  -->
+
+                        <div id="quickReplyCarouselContainer" class="quickReplyCarouselContainer" style="display:none; overflow:hidden">
+
+                            <div style="margin:0px 27px 0px 27px; overflow: hidden">
+
+                                <div id="quickReplyCarouselContainerElement" class="botcart-buttons" style="transform: translateX(0%);"></div>
+
+                            </div><button class="navigation quick-reply nav-left" id="QRnavLeft" style="display: none;"><i class="icon-caret-left" aria-hidden="true"></i></button>
+
+                            <button class="navigation quick-reply nav-right" id="QRnavRight"><i class="icon-caret-right" aria-hidden="true"></i></button>
+
+                        </div>
+
+                        <!-- End Bot Design  -->
+                    </div>
+
+
+
+                    <div class="comment-box">
+                        <div class="bottom-menu-option" style="display: block !important;">
+                            <div id="fixed_button_chat" class="menu-options" style="display: flex;">
+                                <div class="popup-open-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#454f5b" stroke-width="2" stroke-linecap="round">
+                                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                                        <line x1="4" y1="18" x2="14" y2="18"></line>
+                                    </svg>
+                                </div>
+                                <div class="popup-close-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#454f5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                                    </svg>
+                                </div>
+                                <ul style="display: none;"><li class="bk-ss-item"><a class="bk-ss-link color-outline" tabindex="0" data-label="PIN Reset" data-attr="pin_reset"><i class="bkci bkci-pin-reset"></i> <span>PIN Reset</span></a></li><li class="bk-ss-item"><a class="bk-ss-link color-outline" tabindex="0" data-label="Account Status" data-attr="account_query_status"><i class="bkci bkci-account-status"></i> <span>Account Status</span></a></li><li class="bk-ss-item"><a class="bk-ss-link color-outline" tabindex="0" data-label="Interest Management" data-attr="interest_subscription_status"><i class="bkci bkci-interest"></i> <span>Interest Management</span></a></li><li class="bk-ss-item"><a class="bk-ss-link color-outline" tabindex="0" data-label="E-statement" data-attr="e_statement"><i class="bkci bkci-estatement"></i> <span>E-statement</span></a></li><li class="bk-ss-item"><a class="bk-ss-link color-outline" tabindex="0" data-label="Transaction Confirmation" data-attr="transaction_confirmation"><i class="bkci bkci-transaction-confirmed"></i> <span>Transaction Confirmation</span></a></li><li class="bk-ss-divider"></li>
+                                    <li><a tabindex="4001" id="send-chat-script" class=" color-outline" style="display: none;"><i class="icon-email-n"></i> <span>Transcript</span> </a></li>
+                                    <li><a tabindex="4007" id="print-chat-script" class=" color-outline" style="display: none;"><i class="icon-printer-n"></i> <span>Print Transcript</span></a></li>
+                                    <li><a tabindex="4008" id="bot-send-customer-support" class=" color-outline" style="display: inline;"><i class="icon-person"></i> <span>Customer Support</span></a></li>
+                                    <li><a tabindex="4009" id="bot-send-main-menu" class=" color-outline" style="display: inline;"><i class="icon-menu-arrow"></i> <span>Main Menu</span></a></li>
+                                    <li><a tabindex="4010" id="bot-download-app" class=" color-outline" href="https://bka.sh/dnldmsngr" target="_blank" style="display: flex;"><i class="icon-caret-left"></i> <span>Download bKash App</span></a></li>
+                                    <li><a tabindex="4011" id="self-services" class=" color-outline"><i class="icon-gear"></i> <span>Self-services</span></a></li>
+                                    <li>
+                                        <a tabindex="4011" id="file-attachmment" class="file-attachmment color-outline" style="display: none;"><input type="file" class="datafile" name="" id="fileinc" hidden=""> <label for="fileinc" style="width: 100%;"><i class="icon-attach1"></i><span>Send File
+                                                </span></label></a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div style="width: 100%; height: 100%; display: block !important;">
+                            <div class="msg-textarea-wrapper" data-field-label="" style="pointer-events: all;">
+                                <textarea tabindex="4012" placeholder="Typ" style="width: calc(100% - 15px); line-height: 20px; max-height: 100px; height: 24px;" class="msg-textarea chat-input-text white-outline"></textarea><div class="emoji-icon-list-container" style="position: absolute; border: 1px solid gray; background-color: rgb(255, 255, 255); display: none;"><span class="color-outline" tabindex="5000">🙂</span><span class="color-outline" tabindex="5001">🙁</span><span class="color-outline" tabindex="5002">😀</span><span class="color-outline" tabindex="5003">😁</span><span class="color-outline" tabindex="5004">😂</span><span class="color-outline" tabindex="5005">😃</span><span class="color-outline" tabindex="5006">😄</span><span class="color-outline" tabindex="5007">😅</span><span class="color-outline" tabindex="5008">😆</span><span class="color-outline" tabindex="5009">😇</span><br><span class="color-outline" tabindex="5010">😈</span><span class="color-outline" tabindex="5011">😉</span><span class="color-outline" tabindex="5012">😊</span><span class="color-outline" tabindex="5013">😋</span><span class="color-outline" tabindex="5014">😌</span><span class="color-outline" tabindex="5015">😍</span><span class="color-outline" tabindex="5016">😎</span><span class="color-outline" tabindex="5017">😏</span><span class="color-outline" tabindex="5018">😐</span><span class="color-outline" tabindex="5019">😑</span><br><span class="color-outline" tabindex="5020">😒</span><span class="color-outline" tabindex="5021">😓</span><span class="color-outline" tabindex="5022">😔</span><span class="color-outline" tabindex="5023">😕</span><span class="color-outline" tabindex="5024">😖</span><span class="color-outline" tabindex="5025">😗</span><span class="color-outline" tabindex="5026">😘</span><span class="color-outline" tabindex="5027">😙</span><span class="color-outline" tabindex="5028">😚</span><span class="color-outline" tabindex="5029">😛</span><br><span class="color-outline" tabindex="5030">😜</span><span class="color-outline" tabindex="5031">😝</span><span class="color-outline" tabindex="5032">😞</span><span class="color-outline" tabindex="5033">😟</span><span class="color-outline" tabindex="5034">😠</span><span class="color-outline" tabindex="5035">😡</span><span class="color-outline" tabindex="5036">😢</span><span class="color-outline" tabindex="5037">😣</span><span class="color-outline" tabindex="5038">😤</span><span class="color-outline" tabindex="5039">😥</span><br><span class="color-outline" tabindex="5040">😦</span><span class="color-outline" tabindex="5041">😧</span><span class="color-outline" tabindex="5042">😨</span><span class="color-outline" tabindex="5043">😩</span><span class="color-outline" tabindex="5044">😪</span><span class="color-outline" tabindex="5045">😫</span><span class="color-outline" tabindex="5046">😬</span><span class="color-outline" tabindex="5047">😭</span><span class="color-outline" tabindex="5048">😮</span><span class="color-outline" tabindex="5049">😯</span><br><span class="color-outline" tabindex="5050">😰</span><span class="color-outline" tabindex="5051">😱</span><span class="color-outline" tabindex="5052">😲</span><span class="color-outline" tabindex="5053">😳</span><span class="color-outline" tabindex="5054">😴</span><span class="color-outline" tabindex="5055">😵</span><span class="color-outline" tabindex="5056">😶</span><span class="color-outline" tabindex="5057">😷</span><span class="color-outline" tabindex="5058">😸</span><span class="color-outline" tabindex="5059">😹</span><br><span class="color-outline" tabindex="5060">😺</span><span class="color-outline" tabindex="5061">😻</span><span class="color-outline" tabindex="5062">😼</span><span class="color-outline" tabindex="5063">😽</span><span class="color-outline" tabindex="5064">😾</span><span class="color-outline" tabindex="5065">😿</span><span class="color-outline" tabindex="5066">🙀</span><span class="color-outline" tabindex="5067">🙃</span><span class="color-outline" tabindex="5068">💩</span><span class="color-outline" tabindex="5069">🙄</span><br><span class="color-outline" tabindex="5070">☠</span><span class="color-outline" tabindex="5071">👌</span><span class="color-outline" tabindex="5072">👍</span><span class="color-outline" tabindex="5073">👎</span><span class="color-outline" tabindex="5074">🙈</span><span class="color-outline" tabindex="5075">🙉</span><span class="color-outline" tabindex="5076">🙊</span></div><span class="emoji-trigger-button icon-emoji-happy color-outline" tabindex="4013" style="cursor: pointer; font-size: 18px;"></span>
+                                <!-- send button lives here so :focus-within on the pill always wraps both input + send -->
+                                <div class="text-send-btn" style="color: rgb(223, 18, 109); pointer-events: all;">
+                                    <i tabindex="5999" class="icon-send2 color-outline" id="send-chat-message"></i>
+                                </div>
+                                <div class="div" style="display:none; height: 1px;background: red;width: 100%;position: absolute;left: 0;top: 50%;transform: translateY(-50%);">
+                                </div>
+                            </div>
+                        </div>
+                    </div> <!-- -->
+
+                </div>
+
+                <!-- end of chat-main  -->
+
+            </div>
+
+    <!--html for new banner (online)-->
+
+
+
+
+
+
+    <div id="client_html_body">
+        <div data-template="">
+
+            <!-- start chat launching window online here -->
+            <div class="chat_launching_window_online hidden">
+                <div class="chat-main bk-form-card" id="chat-launching-window-online">
+
+                    <div class="chat-window-header drag" style="background: rgb(223, 18, 109);">
+                        <div class="right-chat-window-header" style=" display: flex; align-items: center;">
+                            <p class="chatWindowText previewText" id="chatWindowTextOnline" style="color: rgb(255, 255, 255);">bKash Limited</p>
+                            <div class="icons minimize_button">
+                                <a class="tooltips">
+                                    <i tabindex="6000" class="icon-chevron-down white-outline" style="color: rgb(255, 255, 255);"></i>
+                                    <span style="display: none;">Minimize</span>
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--removed all the label from here-->
+
+                    <div class="chat-form-info">
+                        <p id="launch-msg">বিকাশ থেকে  আছি আপনার সাথে, কীভাবে সহযোগিতা করতে পারি?</p>
+
+                        <div class="fb-google-login">
+                            <span id="online_google_facebook_login_text_label">Sign in with</span>
+                            <a id="facebook_login_button_online">
+                                <i class="icon-facebook2 color-outline" tabindex="1"></i>
+                            </a>
+                            <a id="google_sign_in_online">
+                                <i class="icon-google white-outline" tabindex="2"></i>
+                            </a>
+                            <div class="or_line">
+                                <span id="online_social_login_or_label"> Or </span>
+                            </div>
+                        </div>
+
+                        <p id="chat-form-error"></p>
+
+                        <div class="form-row chat-online-form-language-chooser hidden">
+
+                        </div>
+
+                        <div class="form-row chat-online-form-name">
+                            <!--  <div class="form-label">Name</div> -->
+                            <input tabindex="3" maxlength="40" class="input chat-name color-outline" id="chat-start-name" placeholder="Your name (required)" name="name" type="text">
+                        </div>
+                        <div class="form-row chat-online-form-email">
+                            <!--   <div class="form-label">Email</div> -->
+                            <input tabindex="4" maxlength="40" class="input chat-email color-outline" id="chat-start-email" placeholder="Your email (required)" name="email" type="email">
+                        </div>
+                        <div class="form-row  chat-online-form-phone">
+                            <!-- <div class="form-label">Phone No</div> -->
+                            <div>
+
+                                <div style="float: left;width: 100%">
+                                    <input tabindex="5" maxlength="20" class="input chat-contact color-outline" placeholder="Phone (required)" id="chat-start-contact" name="contact_no" type="text">
+                                </div>
+                                <!--added a div for clear-->
+                                <div style="clear: both"></div>
+
+                            </div>
+                            <!--removed extra p tag from here-->
+                        </div>
+
+                        <!--DEPT_ROUTING -->
+                        <!--   <div id="dept_dropdown_div" class="form-row" style="display:none">
+                          <select name="department" id="dept_dropdown_list">
+
+                          </select>
+                      </div> -->
+
+
+                        <div id="dept_dropdown_div" class="form-row" style="display:none">
+                            <input tabindex="6" id="dept_dropdown_value color-outline" type="text" disabled="">
+                            <ul id="dept_dropdown_list">
+                            </ul>
+                        </div> <div class="privacy">আপনার চ্যাটটি ভবিষ্যত প্রয়োজন এবং সেবার মান নিশ্চিত করার জন্যে স্টোর/ আর্কাইভ অথবা মনিটর করা হতে পারে। 
+Your chat may be stored/ archived or monitored to ensure quality service and for future reference. </div>
+
+
+                        <p class="chat-button start-chat-btn-class">
+                            <button tabindex="5997" name="submit" type="button" class="submit-btn white-outline" id="start-chat-btn" style="background: rgb(223, 18, 109); color: rgb(255, 255, 255);">
+                                Agreed &amp; Start Chat
+                            </button>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <!-- end chat launching window online here -->
+
+
+            <!-- start customized chat launching window online here -->
+            <div class="customized_chat_launching_window_online hidden">
+                <div class="chat-main bk-form-card" id="chat-launching-window-online">
+
+                    <div class="chat-window-header drag" style="background: rgb(223, 18, 109);">
+                        <div class="right-chat-window-header" style=" display: flex; align-items: center;">
+                            <p class="chatWindowText previewText" id="chatWindowTextOnline">Chat with us</p>
+                            <div class="icons minimize_button">
+                                <a class="tooltips">
+                                    <i tabindex="6000" class="icon-chevron-down white-outline" style="color: rgb(255, 255, 255);"></i>
+                                    <span style="display: none;">Minimize</span>
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--removed all the label from here-->
+
+                    <div class="chat-form-info">
+                        <div class="large-logo-container">
+                            <img id="inline-message-logo" src="https://www.bkash.com/" class="https://static.revechat.com/client/images/tom/en/InlineChatOnlineLogo_en.png">
+
+                            <!-- <p></p>  -->
+                        </div>
+
+                        <div class="fb-google-login">
+                            <span id="online_google_facebook_login_text_label">Sign in with </span>
+                            <a id="facebook_login_button_online">
+                                <i tabindex="1" class="icon-facebook2 color-outline"></i>
+                            </a>
+                            <a id="google_sign_in_online">
+                                <i tabindex="2" class="icon-google white-outline"></i>
+                            </a>
+                            <div class="or_line">
+                                <span id="online_social_login_or_label"> Or </span>
+                            </div>
+                        </div>
+
+
+                        <div class="tbl-layout">
+                            <div class="tbl-cell">
+                                <ul class="text-list-banner">
+                                    <li>
+                                        With FB88 Sport Apps – One touch bet Sport on the Go FB88
+                                    </li>
+                                    <li>
+                                        150% Sign Up Bonus
+                                    </li>
+
+                                </ul>
+
+                                <p id="chat-form-error"></p>
+
+                                <div class="form-row chat-online-form-language-chooser hidden">
+
+                                </div>
+
+                                <div class="form-row chat-online-form-name">
+                                    <!--  <div class="form-label">Name</div> -->
+                                    <input tabindex="3" maxlength="40" class="input chat-name color-outline" id="chat-start-name" placeholder="Your name (required)" name="name" type="text">
+                                </div>
+                                <div class="form-row chat-online-form-email">
+                                    <!--   <div class="form-label">Email</div> -->
+                                    <input tabindex="4" maxlength="40" class="input chat-email color-outline" id="chat-start-email" placeholder="Your email (required)" name="email" type="email">
+                                </div>
+
+                                <!--new added select box-->
+                                <div class="form-row">
+                                    <label>Please select one question</label>
+                                    <select tabindex="5" class="questions color-outline">
+
+                                        <option tabindex="6"> Deposit/Withdrawal
+                                        </option>
+                                        <option tabindex="7"> Products
+                                        </option>
+                                        <option tabindex="8"> Promotions
+                                        </option>
+                                        <option tabindex="9"> Others
+                                        </option>
+
+                                    </select>
+                                </div>
+
+                                <div class="form-row  chat-online-form-phone">
+                                    <!-- <div class="form-label">Phone No</div> -->
+                                    <div>
+
+                                        <div style="float: left;width: 100%">
+                                            <input tabindex="11" maxlength="20" class="input chat-contact color-outline" placeholder="Phone (required)" id="chat-start-contact" name="contact_no" type="text">
+                                        </div>
+                                        <!--added a div for clear-->
+                                        <div style="clear: both"></div>
+
+                                    </div>
+                                    <!--removed extra p tag from here-->
+                                </div>
+
+                                <div id="dept_dropdown_div" class="form-row" style="display:none">
+                                    <input tabindex="12" id="dept_dropdown_value" type="text" disabled="">
+                                    <ul id="dept_dropdown_list">
+                                    </ul>
+                                </div>
+
+
+                                <p class="chat-button start-chat-btn-class">
+                                    <button tabindex="13" name="submit" type="button" class="submit-btn white-outline" id="start-chat-btn" style="color: rgb(255, 255, 255);">
+                                        Agreed &amp; Start Chat
+                                    </button>
+                                </p>
+                            </div>
+                            <div class="tbl-cell right-add-image">
+                                <img id="welcome-msg-logo" class="https://static.revechat.com/client/images/tom/en/livechat_welcome_en.jpg" src="https://www.bkash.com/">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- end customized chat launching window online here -->
+
+            <!-- start chat launching window offline here -->
+            <div class="chat_launching_window_offline hidden">
+                <div class="chat-main bk-form-card four-fields" id="chat-launching-window-offline">
+
+
+                    <div class="chat-window-header" style="background: rgb(223, 18, 109);">
+                        <div class="right-chat-window-header" style=" display: flex; align-items: center;">
+                            <div class="chatWindowText previewText" id="chatWindowTextOffline" style="color: rgb(255, 255, 255);">bKash Limited</div>
+                            <div class="icons chat-close-button bot-welcome-hero-close" style="padding-right: 0px!important; right: 0!important; top: 0px!important; cursor: pointer; ">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                        <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span>Close Chat</span>
+                                </a>
+                            </div>
+                            <div class="icons minimize_button" style="padding-right: 5px ; align-items: center !important;">
+                                <a class="tooltips">
+                                    <svg tabindex="6000" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                        <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span style="display: none;">Minimize</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-form-info">
+
+                        <div id="launch-msg-offline">আমাদের সকল কাস্টমার সার্ভিস প্রতিনিধি এখন অফলাইনে রয়েছেন। অনুগ্রহ করে কিছুক্ষণ পর পুনরায় চেষ্টা করুন।  All of our Customer Service Representative are offline now. Please try again later.</div>
+
+
+                        <div class="fb-google-login">
+                            <span id="offline_google_facebook_login_text_label">Sign in with</span>
+                            <a id="facebook_login_button_offline">
+                                <i tabindex="1" class="icon-facebook2 color-outline"></i>
+                            </a>
+                            <a id="google_sign_in_offline">
+                                <i tabindex="2" class="icon-google white-outline"></i>
+                            </a>
+                            <div class="or_line off">
+                                <span id="offline_social_login_or_label"> Or </span>
+                            </div>
+                        </div>
+
+                        <!--new error-row class added-->
+                        <!--removed all the label from here-->
+
+                        <div class="form-row error-row">
+                            <label id="chat-offline-form-error" style="color: red;font-size: 12px"></label>
+                        </div>
+
+                        <div class="form-row chat-offline-form-name">
+                            <!--<div class="form-label">Name</div> -->
+                            <input tabindex="3" class="input chat-name-offline color-outline" maxlength="40" id="chat-name-offline" placeholder="Name (optional)" name="name" type="text">
+                        </div>
+
+                        <div class="form-row chat-offline-form-email">
+                            <!-- <div class="form-label">Email</div> -->
+                            <input tabindex="4" class="input chat-email-offline color-outline" maxlength="40" id="chat-email-offline" placeholder="Email (optional)" name="email" type="email">
+                        </div>
+
+                        <div class="form-row chat-offline-form-phone">
+                            <!--    <div class="form-label">Phone No</div> -->
+
+                            <div style="float: left;width: 100%">
+                                <input tabindex="6" class="input color-outline" maxlength="20" id="chat-contact-offline" placeholder="Phone (optional)" name="phone" type="text">
+                            </div>
+
+                            <div style="clear: both;"></div>
+
+                        </div>
+
+                        <div class="form-row chat-offline-form-subject">
+                            <!--<div class="form-label">Subject</div> -->
+                            <input tabindex="7" class="input color-outline" id="chat-sub-offline" maxlength="80" placeholder="Subject (required)" name="subject" type="text">
+                        </div>
+
+                        <div class="form-row chat-offline-form-message">
+                            <!--  <div class="form-label">Message</div> -->
+                            <textarea tabindex="8" class=" color-outline" rows="3" id="chat-message-offline" maxlength="450" placeholder="Type your message here."></textarea>
+                        </div> <div class="privacy">I agree that my personal data via chat, to be processed by bKash is for the purpose of providing support. The whole data shall be processed and transmitted in accordance with the General Data Protection Regulation (GDPR). </div>
+
+                        <p class="chat-button start-chat-btn-class">
+                            <button tabindex="9" name="submit" class="submit-btn white-outline" type="submit" id="send-offline-message" style="background: rgb(223, 18, 109); color: rgb(255, 255, 255);">Agreed &amp; Send Message</button>
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+            <!-- end chat launching window offline here -->
+
+            <div class="chat_launching_window_offline_notification hidden">
+                <div class="chat-main bk-form-card" id="chat-launching-window-offline-notification">
+                    <div class="chat-window-header" style="background: rgb(223, 18, 109);">
+                        <div class="right-chat-window-header" style=" display: flex; align-items: center;">
+                            <div class="chatWindowText previewText" id="chatWindowTextOffline">Leave a message</div>
+                            <div class="icons chat-close-button bot-welcome-hero-close" style="padding-right: 0px!important; right: 0!important; top: 0px!important; cursor: pointer; ">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                        <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span>Close Chat</span>
+                                </a>
+                            </div>
+                            <div class="icons minimize_button" style="padding-right: 5px ; align-items: center !important;">
+                                <a class="tooltips">
+
+
+                                    <svg tabindex="6000" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down">
+                                        <path d="m6 9 6 6 6-6"></path>
+                                    </svg>
+                                    <span style="display: none;">Minimize</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-form-info">
+                        <div class="offline-table-container">
+                            <div class="offline-table-cell-container">You have reached us outside of our regular office
+                                hours. Please contact us between 08:00AM to 05:00PM Sunday to Thursday.</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- start queue window here -->
+            <div class="queue-message-window hidden">
+                <div class="chat-main bk-form-card" id="queue-message-window">
+
+                    <div class="chat-window-header">
+                        <div class="right-chat-window-header" id="chat-window-background1" style="display: flex; align-items: center; background: rgb(223, 18, 109);">
+                            <p id="chatWindowHeaderText1" class="previewText" style="color: rgb(255, 255, 255);">bKash Limited</p>
+                            <div class="icons chat-close-button bot-welcome-hero-close">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                        <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span>Close Chat</span>
+                                </a>
+                            </div>
+                            <div class="icons minimize_button" style="padding-right: 5px; align-items: center !important;">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                        <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span style="display: none;">Minimize</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-form-info">
+                        <div class="queuing-msg-wrapper">
+                            <img src="./queue-screen-img.png" alt="queue img">
+                            <p id="queuing-msg"></p>
+                            <p class="chat-button">
+                                <input name="submit" value="Chat again" class="submit-btn resend-chat-request" type="button" style="background: rgb(223, 18, 109); color: rgb(255, 255, 255);">
+
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+            <!-- end queue window -->
+
+            <!-- start banned window here -->
+            <div class="banned-message-window hidden">
+                <div class="chat-main bk-form-card" id="banned-message-window">
+
+                    <div class="chat-window-header">
+                        <div class="right-chat-window-header" id="chat-window-background1" style=" display: flex; align-items: center;">
+                            <p id="chatWindowHeaderText1" class="previewText">You have been banned</p>
+                            <div class="icons chat-close-button bot-welcome-hero-close">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                        <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span>Close Chat</span>
+                                </a>
+                            </div>
+                            <div class="icons minimize_button" style="padding-right: 5px">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                        <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span style="display: none;">Minimize</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-form-info">
+                        <div class="queuing-msg-wrapper">
+                            <p id="queuing-msg">You have been banned. please contact administrator or email to <a href="https://www.bkash.com/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3e5f5a5357507e4c5b485b5d565f4a105d5153">[email&nbsp;protected]</a></p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+            <!-- end banned window -->
+
+
+            <!-- start co-browsing support code window here -->
+            <div class="co-browsing-support-code-window hidden">
+                <div class="chat-main chat-window bk-form-card" id="co-browsing-support-code-window">
+
+                    <div class="chat-window-header" style="background: rgb(223, 18, 109);">
+                        <div class="right-chat-window-header" id="chat-window-background1" style="display: flex; align-items: center; background: rgb(223, 18, 109);">
+                            <p id="chatWindowHeaderText1" class="previewText">Generate Co-Browse Support Code</p>
+                            <div class="icons chat-close-button bot-welcome-hero-close">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                        <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span>Close Chat</span>
+                                </a>
+                            </div>
+                            <div class="icons minimize_button" style="padding-right: 5px ; align-items: center !important;">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                        <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span style="display: none;">Minimize</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-form-info">
+                        <div class="support-code-msg-wrapper">
+                            <div> Please share the support code with your agent. </div>
+
+                            <code id="support-code" class="code support-code">
+
+                        </code>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- end co-browsing support code window -->
+
+
+
+            <!-- start chat window here -->
+            <div class="visitor-chat-window hidden">
+                <div class="chat-main chat-window" style="margin-top: -3px; clear: both;" id="visitor-chat-window">
+
+                    <!-- Bot initial welcome screen hero (shown only via .bot-initial-screen) -->
+                    <div class="bot-welcome-hero" style="display:none;">
+                        <div class="bot-welcome-hero-bar">
+                            <span class="bot-welcome-hero-brand">
+                                <span class="bot-welcome-hero-wordmark">bKash</span>
+                                <img class="bot-welcome-hero-logo" src="./bkash-logo-with-text.svg" alt="bKash">
+                            </span>
+                            <div style="display: flex; align-items: center; ">
+                                <div class="icons chat-close-button bot-welcome-hero-close">
+                                    <a class="tooltips">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                            <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                        <span>Close Chat</span>
+                                    </a>
+                                </div>
+                                <div class="icons minimize_button bot-welcome-hero-minimize">
+                                    <a class="tooltips">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                            <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                        <span style="display: none;">Minimize</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="bot-welcome-hero-greeting">Hello there!</p>
+                        <h2 class="bot-welcome-hero-title">How can we assist you today?</h2>
+                    </div>
+                    <!-- /Bot initial welcome screen hero -->
+
+                    <div class="chat-window-header light-theme-window-header" style="background: rgb(223, 18, 109);">
+
+                        <div class="right-chat-window-header  queue-window" style="display: none; align-items: center;">
+                             <img class="right-chat-window-header-logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0NCA0NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iMjIiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0zMS4zMzg0IDI0LjQxODRMMTguNTIzOSAyMi4zNjY3TDIwLjIyMjcgMzAuMTY4NUwzMS4zMzg0IDI0LjQxODRaIiBmaWxsPSIjRDEyMDUzIi8+CjxwYXRoIGQ9Ik0zMS4zMzggMjQuNDE4NEwyMS42ODE4IDEwLjcxMDlMMTguNTI1OSAyMi4zNjkyTDMxLjMzOCAyNC40MTg0WiIgZmlsbD0iI0RGMTI2RCIvPgo8cGF0aCBkPSJNMTguMjI2NiAyMi4yMTEyTDguMTA4ODkgOUwyMS4zNTg0IDEwLjYxNzFMMTguMjI2NiAyMi4yMTEyWiIgZmlsbD0iI0QxMjA1MyIvPgo8cGF0aCBkPSJNMTMuNjE4MyAxNi42OTA2TDggMTEuMjgxMkg5LjQ3ODg4TDEzLjYxODMgMTYuNjkwNloiIGZpbGw9IiM5RTE2MzgiLz4KPHBhdGggZD0iTTM0LjA3MTQgMTcuNzU0OUwzMS42OTM2IDI0LjM0NDRMMjcuODM5NCAxOC44OThMMzQuMDcxNCAxNy43NTQ5WiIgZmlsbD0iI0QxMjA1MyIvPgo8cGF0aCBkPSJNMjEuNzE4MyAyOS43NzM1TDMxLjA0ODIgMjUuOTQ0MkwzMS40Mzk3IDI0LjcyNzFMMjEuNzE4MyAyOS43NzM1WiIgZmlsbD0iI0RGMTI2RCIvPgo8cGF0aCBkPSJNMTQuMjU2MyAzN0wxOC4yNTMyIDIyLjY3NTNMMjAuMjgwNiAzMS45OTU1TDE0LjI1NjMgMzdaIiBmaWxsPSIjOUUxNjM4Ii8+CjxwYXRoIGQ9Ik0zNC40NDM1IDE3LjgwNjZMMzMuNDYyNCAyMC41Mjc0TDM3LjAwMDEgMjAuNDY4MUwzNC40NDM1IDE3LjgwNjZaIiBmaWxsPSIjREYxMjZEIi8+Cjwvc3ZnPgo=" alt="bKash" style="filter: none">
+                            <p class="chatWindowText previewText" id="chatWindowTextOffline" style="display: none;">bKash Limited</p>
+                            <div class="icons chat-close-button bot-welcome-hero-close">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                        <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span>Close Chat</span>
+                                </a>
+                            </div>
+                            <div class="icons minimize_button" style="padding-right: 5px; align-items: center !important;">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                        <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span style="display: none;">Minimize</span>
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <!--
+                        start voice/video chat control panel
+                    -->
+
+                        <div id="voice-panel-module" style="display:none">
+
+                            <div class="voice-call-div">
+
+                                <!--top bar agent info section added-->
+                                <div class="agent-info-wrapper">
+                                    <!-- bk: avatar removed — it was 60px + a 38px box-shadow, so it trailed
+                                     below the slim header. The header logo is drawn via
+                                     .agent-info-wrapper::before in the inline <style> above. REVERT before commit.
+                                <div class='agent-profile-img'>
+                                </div>
+                                <div class="agent-profile-img-modern" style="display: none;">
+                                    <div class="profile-img-content">
+                                        <div class="shadow-one"></div>
+                                        <div class="shadow-two"></div>
+                                        <div class="profile-img"></div>
+                                        <span></span>
+                                    </div>
+                                </div>
+                                -->
+                                    <!-- Modern theme's profile picture end -->
+
+                                    <div class="agent-info-text">
+                                        <p class="support-agent-name"></p>
+                                        <!--<span class="support-agent-designation"></span>-->
+
+
+                                        <ul class="topbar-icon-list" style="display: none;">
+
+                                        </ul>
+                                    </div>
+                                    <div class="company-logo-img" style="display: none;">
+                                        <!-- <img src="../images/company-logo.png" alt="company-logo" /> -->
+                                    </div>
+
+                                    <div class="right-chat-window-header" id="chat-window-background2">
+                                        <p id="chatWindowHeaderText2" class="previewText" style="color: rgb(255, 255, 255); display: none;">bKash Limited</p>
+                                        <!--chat close icon added with tooltips-->
+                                        <div class="icons bot-close-button">
+                                            <a class="tooltips">
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                                    <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                    <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                </svg>
+                                                <span>Close Chat</span>
+                                            </a>
+                                        </div>
+                                        <div class="icons minimize_button" style="padding-right: 5px">
+
+                                            <a class="tooltips">
+                                                </a><a class="tooltips">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                                        <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                    </svg>
+                                                    <span style="display: none;">Close Chat</span>
+                                                </a>
+                                                <span style="display: none;"></span>
+                                            
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> <!-- -->
+
+                    </div>
+
+                    <!--changed the height in inline style-->
+
+                    <!--  voice/video call start-->
+                    <div class="voice-video-call-container">
+                        <div class="camera-control">
+                            <a href="https://www.bkash.com/#" class="rotate-camera" style=""><i class="icon-camera_rotate"></i></a>
+                            <span id="statusText" class="status-text"></span>
+                            <span id="timeDisplay" class="display-time"><i class="icon-clock2"></i> 00:00:00</span>
+                        </div>
+
+                        <ul class="voice-call-avatar-wrapper" style="display: none;">
+                            <li>
+                                <img src="./audio-call-avatar.png" alt="list-img">
+                            </li>
+                            <li>
+                                <span class="icon-uniE762"></span>
+                                <span class="icon-tab"></span>
+                            </li>
+                            <li>
+                                <img src="./audio-call-avatar.png" alt="list-img">
+                            </li>
+                        </ul>
+                        <ul class="video-call-avatar-wrapper" style="display: none;">
+                            <li>
+                                <span class="icon-video_mute"></span>
+                                <span>Customer Service Representative camera is unavailable</span>
+                            </li>
+                        </ul>
+                        <ul class="screen-share-avatar-wrapper" style="display: none;">
+                            <li>
+                                <span class="icon-screen-sharing"></span>
+                                <span>Screen Sharing is Running</span>
+                            </li>
+                        </ul>
+
+                        <video id="remoteVideoPlayer" autoplay="" playsinline="" class="remote-video-player"></video>
+
+                        <div class="local-video-player call-sender-viedo-wrapper">
+                            <img src="./audio-call-avatar.png" alt="list-img" style="display: none;">
+                            <video id="localVideoPlayer" autoplay="" playsinline="true"></video>
+                        </div>
+
+                        <div class="control-panle-of-video">
+                            <ul>
+
+                                <li id="screenShareButtonInternal" class="screenShareButton" style="display: none;"><a href="https://www.bkash.com/#" class="active"><i aria-hidden="true" class="icon-screen-sharing"></i></a></li>
+
+                                <li class="volumn-button-container" style="display: none;">
+                                    <div class="call-volume-slider-warrper" style="display: none;">
+                                        <div class="volumn-slider" style="display: none;"></div>
+                                        <input class="input-range" orient="vertical" type="range" step="0.1" value="1" min="0" max="1">
+                                    </div>
+                                    <a href="https://www.bkash.com/#" class="volumn-button"><i id="remoteAudioSoundButton" aria-hidden="true" class="icon-speaker_v"></i></a>
+                                </li>
+
+                                <li><a href="https://www.bkash.com/#" id="muteUnmuteButton"><i aria-hidden="true" class="icon-audio"></i></a>
+                                </li>
+                                <li style="">
+                                    <a href="https://www.bkash.com/#" title="Video Call" id="enableDisableVideo"><i aria-hidden="true" class="icon-video"></i></a>
+                                </li>
+                                <li>
+                                    <a style="" id="cancelButton" href="https://www.bkash.com/#" class="end-call" title="End call">
+                                        <i aria-hidden="true" class="icon-receiver"></i>
+                                    </a>
+                                    <a style="display: none;" id="endButton" href="https://www.bkash.com/#" class="end-call" title="End call">
+                                        <i aria-hidden="true" class="icon-receiver"></i>
+                                    </a>
+                                </li>
+                                <li style="display: none;">
+                                    <a id="chat-on-off" href="https://www.bkash.com/#" title="Chat" class="chat-on-off"><i aria-hidden="true" class="icon-chat1"></i></a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!--  voice/video call end-->
+
+
+                    <div class="chat-form-info" style="overflow:auto; height:280px">
+                        <div class="otp-wrapper" style="display: none;">
+                            <div class="verify-number-card-wrapper">
+                                <div class="otp-modal-close"><i class="ph ph-x">x</i></div>
+                                <img id="otp-sending-image" alt="">
+                                <h2 class="title">Verify your number</h2>
+                                <p class="text">
+                                    Enter the verification code we sent to
+                                    <span class="otp-cc">316</span> <span class="otp-number">555-0116</span>
+                                </p>
+                                <div class="input-group">
+                                    <span><input type="number" class="input-field"></span>
+                                    <span><input type="number" class="input-field"></span>
+                                    <span><input type="number" class="input-field"></span>
+                                    <span><input type="number" class="input-field"></span>
+                                </div>
+                                <p class="incorrect-text" style="display: none; color:red;">Incorrect OTP</p>
+                                <div class="verify-status">
+                                    <h2 class="title">Didn’t receive code?</h2>
+                                    <p class="text otp-expired">You may request a new code in <span class="remaining-time">00:00</span></p>
+                                    <p class="text otp-request-again" style="display: none; text-decoration: underline; cursor: pointer;">Request code
+                                        again</p>
+                                </div>
+                                <button class="submit-btn" style="background: rgb(223, 18, 109); color: rgb(255, 255, 255);">Submit</button>
+                            </div>
+                        </div>
+                        <!--  chat send to email end-->
+
+                        <div class="send-email-wrapper" style="display:none">
+                            <p>Do you want to e-mail this conversation?</p>
+                            <div class="email-trans">
+                                <input tabindex="4002" type="email" placeholder="Email address" class="input color-outline" maxlength="40">
+                                <p>
+                                    <button tabindex="4003" class="submit-btn white-outline" type="button" style="background: rgb(223, 18, 109); color: rgb(255, 255, 255);">Send</button>
+                                    <a tabindex="4006" href="https://www.bkash.com/" class="color-outline">No, Thanks</a>
+                                </p>
+                            </div>
+                        </div>
+                        <!--   chat send to email end-->
+
+
+                        <div id="chat_message_area" class="chat_message_area" style="overflow:hidden;"><div><div class="typing-text-show"><div class="loader"><span></span><span></span><span></span><span></span></div></div></div><div><div class="typing-text-show"><div class="loader"><span></span><span></span><span></span><span></span></div></div></div><div id="top-spacer"></div></div>
+                        <!-- Start Bot Design  -->
+
+                        <div id="quickReplyCarouselContainer" class="quickReplyCarouselContainer" style="display:none; overflow:hidden">
+
+                            <div style="margin:0px 27px 0px 27px; overflow: hidden">
+
+                                <div id="quickReplyCarouselContainerElement" class="botcart-buttons"></div>
+
+                            </div><button class="navigation quick-reply nav-left" id="QRnavLeft"><i class="icon-caret-left" aria-hidden="true"></i></button>
+
+                            <button class="navigation quick-reply nav-right" id="QRnavRight"><i class="icon-caret-right" aria-hidden="true"></i></button>
+
+                        </div>
+
+                        <!-- End Bot Design  -->
+                    </div>
+
+
+
+                    <div class="comment-box">
+                        <div class="bottom-menu-option">
+                            <div id="fixed_button_chat" class="menu-options">
+                                <div class="popup-open-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#454f5b" stroke-width="2" stroke-linecap="round">
+                                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                                        <line x1="4" y1="18" x2="14" y2="18"></line>
+                                    </svg>
+                                </div>
+                                <div class="popup-close-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#454f5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                                    </svg>
+                                </div>
+                                <ul style="display: none;">
+                                    <li><a tabindex="4001" id="send-chat-script" class=" color-outline" style="display: none;"><i class="icon-email-n"></i> <span>Transcript</span> </a></li>
+                                    <li><a tabindex="4007" id="print-chat-script" class=" color-outline" style="display: none;"><i class="icon-printer-n"></i> <span>Print Transcript</span></a></li>
+                                    <li><a tabindex="4008" id="bot-send-customer-support" class=" color-outline"><i class="icon-person"></i> <span>Customer Support</span></a></li>
+                                    <li><a tabindex="4009" id="bot-send-main-menu" class=" color-outline"><i class="icon-menu-arrow"></i> <span>Main Menu</span></a></li>
+                                    <li><a tabindex="4010" id="bot-download-app" class=" color-outline" href="https://bka.sh/dnldmsngr" target="_blank"><i class="icon-caret-left"></i> <span>Download bKash App</span></a></li>
+                                    <li><a tabindex="4011" id="self-services" class=" color-outline"><i class="icon-gear"></i> <span>Self-services</span></a></li>
+                                    <li>
+                                        <a tabindex="4011" id="file-attachmment" class="file-attachmment color-outline" style="display: none;"><input type="file" class="datafile" name="" id="fileinc" hidden=""> <label for="fileinc" style="width: 100%;"><i class="icon-attach1"></i><span>Send File
+                                                </span></label></a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div style="width: 100%; height: 100%;">
+                            <div class="msg-textarea-wrapper">
+                                <textarea tabindex="4012" placeholder="Type here to chat" style="width: calc(100% - 15px);line-height: 20px; max-height: 100px;" class="msg-textarea chat-input-text white-outline"></textarea>
+                                <!-- send button lives here so :focus-within on the pill always wraps both input + send -->
+                                <div class="text-send-btn" style="color: rgb(223, 18, 109);">
+                                    <i tabindex="5999" class="icon-send2 color-outline" id="send-chat-message"></i>
+                                </div>
+                                <div class="div" style="display:none; height: 1px;background: red;width: 100%;position: absolute;left: 0;top: 50%;transform: translateY(-50%);">
+                                </div>
+                            </div>
+                        </div>
+                    </div> <!-- -->
+
+                </div>
+
+                <!-- end of chat-main  -->
+
+            </div>
+
+            <!-- end chat window here-->
+
+            <!-- start post chat survey form -->
+            <div class="post-chat-survey-form hidden">
+
+                <div class="chat-main bk-form-card" id="post-chat-survey-form">
+
+                    <div class="chat-window-header">
+                        <div class="right-chat-window-header" id="chat-window-background3" style="display: flex; align-items: center; background: rgb(223, 18, 109);">
+                            <p class="chatWindowText previewText" style="color: rgb(255, 255, 255);">bKash Limited</p>
+                            <div class="icons chat-close-button bot-welcome-hero-close">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20" fill="none">
+                                        <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span>Close Chat</span>
+                                </a>
+                            </div>
+                            <div class="icons minimize_button" style="align-items: center !important;">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                        <path d="M6 9L12 15L18 9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    <span style="display: none;">Minimize</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-form-info">
+
+                        <!--new section added for rating-->
+                        <div class="rating-wrapper">
+                            <p id="greeting-msg">Please help us to improve our service by rating this chat.
+
+এই চ্যাটটিকে আপনার মূল্যবান রেটিং দিয়ে সেবার মান উন্নয়নে সহায়তা করুন।  </p>
+
+                            <div class="survey-show-letter" style="display:none">
+
+                                <div class="rating">
+                                    <input tabindex="1" type="radio" id="star1" name="rating" value="poor" class=" color-outline"><label class="icon-star-full color-outline" for="star1" title="Poor"></label>
+                                    <input tabindex="2" type="radio" id="star2" name="rating" value="bad" class=" color-outline"><label class="icon-star-full color-outline" for="star2" title="Bad"></label>
+                                    <input tabindex="3" type="radio" id="star3" name="rating" value="moderate" class=" color-outline"><label class="icon-star-full color-outline" for="star3" title="Moderate"></label>
+                                    <input tabindex="4" type="radio" id="star4" name="rating" value="good" class=" color-outline"><label class="icon-star-full color-outline" for="star4" title="Good"></label>
+                                    <input tabindex="5" type="radio" id="star5" name="rating" value="excellent" class=" color-outline"><label class="icon-star-full color-outline" for="star5" title="Excellent"></label>
+                                </div>
+
+                            </div>
+
+
+                            <div class="survey-show-digit" style="display:none">
+                                <div id="dummyForRating"></div>
+
+                                <div class="rating">
+                                    <input type="radio" id="star1" name="rating" value="1"><label tabindex="4001" class="icon-star-full color-outline" for="star1" title="1"></label>
+                                    <input type="radio" id="star2" name="rating" value="2"><label tabindex="4002" class="icon-star-full color-outline" for="star2" title="2"></label>
+                                    <input type="radio" id="star3" name="rating" value="3"><label tabindex="4003" class="icon-star-full color-outline" for="star3" title="3"></label>
+                                    <input type="radio" id="star4" name="rating" value="4"><label tabindex="4004" class="icon-star-full color-outline" for="star4" title="4"></label>
+                                    <input type="radio" id="star5" name="rating" value="5"><label tabindex="4005" class="icon-star-full color-outline" for="star5" title="5"></label>
+                                </div>
+
+                            </div>
+
+
+
+                            <div style="clear: both;"></div>
+
+                            <br>
+                            <p class="chat-button start-chat-btn-class">
+                                <button tabindex="5000" name="submit" type="button" class="submit-btn white-outline" id="submit-feedback-btn" style="color: rgb(255, 255, 255); background: rgb(223, 18, 109);">
+                                    Submit
+                                </button>
+                            </p>
+
+                            <!--<p class="chat-button">
+                            <input name="submit-feedback" value="Send Feedback" id="submit-feedback" type="submit">
+                        </p> -->
+
+                            <!-- <p class="chat-button"> -->
+                            <a tabindex="5001" class="no-feedback color-outline" href="https://www.bkash.com/#">No, Thanks </a>
+                            <!-- </p> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end post chat survey form -->
+
+            <!-- start post chat greetings form -->
+            <div class="post-chat-greetings-form hidden">
+                <div class="chat-main bk-form-card" style="margin-top: 0px; clear: both;" id="post-chat-greetings-form">
+                    <div class="chat-window-header">
+                        <div class="right-chat-window-header" id="chat-window-background4" style=" display: flex; align-items: center;">
+                            <p class="chatWindowText previewText">Chat with us</p>
+                            <div class="icons chat-close-button bot-welcome-hero-close">
+                                <a class="tooltips">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+                                        <path d="M6 6L18 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        </path>
+                                        <path d="M18 6L6 18" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        </path>
+                                    </svg>
+                                    <span>Close Chat</span>
+                                </a>
+                            </div>
+                            <div class="icons minimize_button">
+                                <a class="tooltips">
+                                    <i tabindex="6000" class="icon-chevron-down white-outline" style="color: rgb(255, 255, 255);"></i>
+                                    <span style="display: none;">Minimize</span>
+
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-form-info">
+                        <div class="post-chat-gretting-wrapper">
+
+                            <p id="final-greeting-msg">Thanks for your feedback and time. Have a nice day!</p>
+
+                            <!-- <p style="text-align: center">
+                             <input id="emailSenderButton" name="submit" value="Email Transcript" class="submit-btn" type="button" />
+                         </p> -->
+
+                            <p>
+                                <input name="submit" value="Chat Again" class="resend-chat-request" type="button">
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- end post chat greetings form -->
+
+
+
+            <!-- incoming message container template -->
+            <div class="second-chat-message hidden" id="second-chat-msg-tmpl">
+                <i class="icon icon_profile_1" style="float: left"></i>
+                <div class="msgbox secondbox" style="background: rgb(255, 255, 255);">
+                    <p style="text-align: justify; margin-top: 0;">
+                        <b>Name Here</b>
+                        <br> message here
+                    </p>
+                </div>
+                <div style="clear:both"></div>
+            </div>
+
+            <!-- outgoing message container template -->
+            <div class="first-chat-message hidden" id="first-chat-msg-tmpl">
+                <i class="icon icon_profile_2" style="float: left"></i>
+                <div class="msgbox firstbox" style="background: rgb(253, 253, 253);">
+                    <p style="text-align: justify; margin-top: 0;">
+                        <b>Name Here</b>
+                        <br> message here
+                    </p>
+                </div>
+                <i class="icon icon_profile_2" style="float: left"></i>
+                <div style="clear:both"></div>
+            </div>
+
+            <!-- file/attachment container template -->
+            <div class="file-msg hidden" id="image-file">
+                <div>
+                    <i class="icon icon_profile_1"></i>
+                    <div class="msg-thumb">
+                        <a href="https://www.bkash.com/" target="_blank">
+                            <!-- <img src="https://uat-livechat.bkash.com/omnichannel-file/omnichannel-client/files/document.png"> -->
+                            <img src="https://www.bkash.com/">
+                        </a>
+                    </div>
+                    <div style="clear: both"></div>
+                </div>
+
+                <div class="msg-details"></div>
+            </div>
+
+
+            <div class="file-msg multi-files hidden" id="text-file">
+                <div>
+                </div>
+                <div class="multi-files-name-wrapper">
+                    <div class="msg-details">
+
+                        <a href="https://www.bkash.com/" target="_blank"> </a>
+
+                    </div>
+
+                    <div style="clear: both;"></div>
+                </div>
+            </div>
+
+            <div class="file-msg multi-files hidden" id="video-file">
+                <div class="multi-files-name-wrapper">
+                    <div class="single-message-box" style="padding: 0;">
+                        <video controls="" src="" playsinline="true" preload="metadata">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+
+                    <div style="clear: both;"></div>
+                </div>
+                <div style="clear: both;"></div>
+            </div>
+
+            <div class="file-msg multi-files hidden" id="audio-file">
+                <div class="multi-files-name-wrapper">
+                    <div class="single-message-box" style="padding: 0;">
+                        <audio controls="" src=""></audio>
+                    </div>
+
+                    <div style="clear: both;"></div>
+                </div>
+                <div style="clear: both;"></div>
+            </div>
+
+            <!-- voice/video call log container -->
+            <div class="voice-msg hidden" id="voice-msg">
+                <div>
+                    <span class="sending-time"></span>
+                </div>
+                <div>
+                    <i class="icon-phone-handset"></i>
+                </div>
+                <div class="voice-call-duration" style="text-align:right"></div>
+            </div>
+
+            <!-- video call log container -->
+            <div class="voice-msg hidden" id="video-msg">
+                <div>
+                    <span class="sending-time"></span>
+                </div>
+                <div>
+                    <i class="icon-camera-video"></i>
+                </div>
+                <div class="voice-call-duration" style="text-align:right"></div>
+            </div>
+
+            <!-- co-browsing log container -->
+            <div class="voice-msg hidden" id="co-browsing-msg">
+                <div>
+                    <span class="sending-time"></span>
+                </div>
+                <div>
+                    <div class="notification co-browsing-notification"><img src="./co-browse.png" alt="img"></div>
+                </div>
+                <div class="co-browsing-duration" style="text-align:right"></div>
+            </div>
+
+
+            <div class="typing_status hidden" id="typing-msg"></div>
+            <div class="progress hidden"></div>
+
+
+            <!-- modal prompt template -->
+            <div id="modal-background">
+            </div>
+
+            <div id="modal-content">
+                <div id="modal-content-icon" class="modal-content-icon" style="display:none;"></div>
+                <p>Default confirmation message</p>
+                <button type="button" id="close-modal-btn" class="modal-button" style="color: rgb(255, 255, 255);">Cancel</button>
+                <button type="button" id="ok-modal-btn" class="modal-button" style="background: rgb(223, 18, 109); color: rgb(255, 255, 255);">Yes</button>
+
+            </div>
+
+            <div id="modal-content-plugin">
+                <h4>Please Install Screen Sharing Extension <span aria-hidden="true" class="icon-cross" style="color: rgb(255, 255, 255);"></span></h4>
+                <p>To share your screen, you will need to install an extension. Then you can return here to start you
+                    call again.</p>
+                <a target="_blank" href="https://chrome.google.com/webstore/detail/reve-chat-screen-capturin/mdjljoiaeenpboejapmbogfjpdljjndh?hl=en">
+                    Install Screen Sharing Extension
+                </a>
+            </div>
+
+            <!--
+         <div id="modal-email-input-content" class="modal">
+            <p>Enter your email address</p>
+            <input type="type" class="client-email" placeholder="Email address" />
+            <p style="color:black; display:none" class="error-status">  </p>
+            <p style="margin-bottom:10px;"></p>
+            <input type="button" class="send-email" value="Send" />
+            <input type="button" class="close-modal-btn" value="Close" />
+        </div>
+        -->
+
+            <div id="alert-window">
+                <p id="alert-status-message"></p>
+                <br>
+                <input type="button" id="alert-ok" value="Ok">
+            </div>
+
+            <!-- connect/reconnect message container  -->
+            <div id="disconnect-container" style="display: none">
+                <div class="disconnected_toast_container">
+                    <div class="revechat_toast_Disconnected disconnected_toast" style="-moz-user-select: none;">
+                        <div class="revechat_toast_disconnected_Image reconnecting_toast_image">
+                            <div class="revechat_toast_disconnected_image_Dot dot gray"></div>
+                            <div class="revechat_toast_disconnected_image_Dot dot gray"> </div>
+                            <div class="revechat_toast_disconnected_image_Dot dot gray"> </div>
+                        </div>
+                        <div class="reconnecting_toast_text jx_ui_Widget">Reconnecting</div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- voice video control panel -->
+
+            <audio id="remoteAudioPlayer" autoplay="" controls="" style="display:none"></audio>
+            <!-- Start of Tone players -->
+            <audio id="connectTonePlayer" style="display:none" preload="none">
+                <!-- html5 audio supporting browsers will use this player -->
+                <source id="connectToneSource" src="https://uat-livechat.bkash.com/omnichannel-file/omnichannel-client/files/connectTone.mp3" type="audio/mpeg">
+            </audio>
+            <audio id="ringTonePlayer" loop="" style="display:none" preload="none">
+                <!-- html5 audio supporting browsers will use this player -->
+                <source id="ringToneSource" src="https://uat-livechat.bkash.com/omnichannel-file/omnichannel-client/files/ringTone.mp3" type="audio/mpeg">
+            </audio>
+            <audio id="progressTonePlayer" loop="" style="display:none" preload="none">
+                <!-- html5 audio supporting browsers will use this player -->
+                <source id="progressToneSource" src="https://uat-livechat.bkash.com/omnichannel-file/omnichannel-client/files/progressTone.mp3" type="audio/mpeg">
+            </audio>
+            <audio id="failTonePlayer" style="display:none" preload="none">
+                <!-- html5 audio supporting browsers will use this player -->
+                <source id="failToneSource" src="https://uat-livechat.bkash.com/omnichannel-file/omnichannel-client/files/failTone.mp3" type="audio/mpeg">
+            </audio>
+            <!-- End of Tone Players -->
+
+
+            <div id="incoming-modal-background"></div>
+            <div id="incoming-modal-content">
+                <p>Default confirmation message</p>
+
+                <input type="button" id="reject-modal-btn" value="Reject" class="color-outline" style="color: rgb(255, 255, 255);">
+                <input type="button" id="accept-modal-btn" value="Accept" class="white-outline" style="background: rgb(223, 18, 109); color: rgb(255, 255, 255);">
+            </div>
+            <!-- end voice/video control panel -->
+
+            <!--divs for voice and video-->
+            <!--divs for voice and video-->
+            <div id="panelDiv" style="display:none">
+
+            </div>
+            <!-- Finish voice/video panel-->
+
+        </div>
+    </div>
+
+
+    <div class="online-banner-0 online-banner hidden">
+        <div id="txt0" class="chatArea">
+            <div class="pageHolder white-outline" tabindex="0" style="color: rgb(255, 255, 255); background: rgb(223, 18, 109);"> <i class="icon icon-envelope-light" style="color: rgb(255, 255, 255);"></i> <span id="chatText0">Chat with us</span>
+            </div>
+        </div>
+    </div>
+    <div class="online-banner-1 online-banner hidden">
+        <div id="txt1" class="chatArea">
+            <div class="pageHolder white-outline" tabindex="0" style="color: rgb(255, 255, 255); background: rgb(223, 18, 109);"> <i class="icon icon-user" style="color: rgb(255, 255, 255);"></i> <span id="chatText1">Chat
+                    with us</span>
+            </div>
+        </div>
+    </div>
+    <div class="online-banner-2 online-banner hidden">
+        <div id="txt2" class="chatArea">
+            <div class="pageHolder white-outline" tabindex="0" style="color: rgb(255, 255, 255); background: rgb(223, 18, 109);"> <i class="icon icon-rate_review" style="color: rgb(255, 255, 255);"></i> <span id="chatText2">Chat with us</span>
+            </div>
+        </div>
+    </div>
+    <div class="online-banner-3 online-banner hidden">
+        <div id="txt3" class="chatArea">
+            <div class="chatwindow">
+                <div class="chat-image"> <i class="icon icon-revechat-user-chat" style="float: right"></i>
+                    <div style="clear: both"></div>
+                </div>
+                <div class="chat-msg"> <span id="chatText3" class="text-color previewText">Chat with us</span>
+                </div>
+                <div class="chat-input">
+                    <input disabled="" type="text" name="firstname">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="online-banner-4 online-banner hidden">
+        <div id="txt4" class="chatArea">
+            <div class="chatwindow">
+                <div class="chat-image"> <i class="icon icon-revechat-group-chat" style="float: right"></i>
+                    <div style="clear: both"></div>
+                </div>
+                <div class="chat-msg"> <span id="chatText4" class="text-color previewText">Chat with us</span>
+                </div>
+                <div class="chat-input">
+                    <input disabled="" type="text" name="firstname">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="online-banner-5 online-banner hidden">
+        <div id="txt5" class="chatArea banner-without-icon">
+            <div class="pageHolder round-banner white-outline" tabindex="0" style="color: rgb(255, 255, 255); background: rgb(223, 18, 109);">
+                <i class="icon icon-rate_review" style="color: rgb(255, 255, 255);"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="online-banner-8 online-banner hidden">
+        <div>
+            <img class="custom-banner-img color-outline" tabindex="0" alt="custom-banner-img" src="./063dc0e2-6749-4f44-9e24-d6a9d57f74f4.png">
+        </div>
+    </div>
+
+
+    <div class="mobile-online-banner hidden">
+        <div class="chatArea mobile">
+            <div class="pageHolder  round-banner" style="background: rgb(223, 18, 109);">
+                <i style="color: #FFFFFF" class="icon icon-rate_review"></i>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="offline-banner-0 offline-banner hidden">
+        <div id="offlineTxt0" class="chatAreaOffline">
+            <div class="pageHolder" style="color: rgb(255, 255, 255); background: rgb(223, 18, 109);"> <i class="icon icon-envelope-light" style="color: rgb(255, 255, 255);"></i> <span id="chatTextOffline0">Leave us a
+                    message</span>
+            </div>
+        </div>
+    </div>
+    <div class="offline-banner-1 offline-banner hidden">
+        <div id="offlineTxt1" class="chatAreaOffline">
+            <div class="pageHolder" style="color: rgb(255, 255, 255); background: rgb(223, 18, 109);"> <i class="icon icon-user" style="color: rgb(255, 255, 255);"></i> <span id="chatTextOffline1">Leave us a
+                    message</span>
+            </div>
+        </div>
+    </div>
+    <div class="offline-banner-2 offline-banner hidden">
+        <div id="offlineTxt2" class="chatAreaOffline">
+            <div class="pageHolder" style="color: rgb(255, 255, 255); background: rgb(223, 18, 109);"> <i class="icon icon-rate_review" style="color: rgb(255, 255, 255);"></i> <span id="chatTextOffline2">Leave us a
+                    message</span>
+            </div>
+        </div>
+    </div>
+    <div class="offline-banner-3 hidden">
+        <div id="offlineTxt3" class="chatAreaOffline">
+            <div class="chatwindowOffline">
+                <div class="chat-image"> <i class="icon icon-revechat-user-chat" style="float: right"></i>
+                    <div style="clear: both"></div>
+                </div>
+                <div class="chat-msg"> <span id="chatTextOffline3" class="text-color previewText">Leave us a
+                        message</span>
+                </div>
+                <div class="chat-input">
+                    <input disabled="" type="text" name="firstname">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="offline-banner-4 hidden">
+        <div id="offlineTxt4" class="chatAreaOffline">
+            <div class="chatwindowOffline">
+                <div class="chat-image"> <i class="icon icon-revechat-group-chat" style="float: right"></i>
+                    <div style="clear: both"></div>
+                </div>
+                <div class="chat-msg"> <span id="chatTextOffline4" class="text-color previewText">Leave us a
+                        message</span>
+                </div>
+                <div class="chat-input">
+                    <input disabled="" type="text" name="firstname">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="offline-banner-5 offline-banner hidden">
+        <div id="offlineTxt5" class="chatAreaOffline banner-without-icon">
+            <div class="pageHolder round-banner" style="color: rgb(255, 255, 255); background: rgb(223, 18, 109);">
+                <i class="icon icon-rate_review" style="color: rgb(255, 255, 255);"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="offline-banner-8 offline-banner hidden">
+        <div>
+            <img class="custom-banner-img" alt="custom-banner-img" src="./063dc0e2-6749-4f44-9e24-d6a9d57f74f4.png">
+        </div>
+    </div>
+
+    <div class="mobile-offline-banner hidden">
+        <div class="chatAreaOffline mobile">
+            <div class="pageHolder  round-banner" style="background: rgb(223, 18, 109);">
+                <i style="color: #FFFFFF" class="icon icon-rate_review"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- start custom fields placeholder -->
+    <div class="dummy_question_preview_client" style="display:none">
+        <div class="row pre-chat-form-fields" style="text-align:left;" data-required="0">
+            <div class="col-md-12 question_preview_inner_container">
+                <label for="question">Question</label>
+                <input class="form-control" name="question" placeholder="Your answer" data-index="-1" type="text">
+            </div>
+        </div>
+    </div>
+
+    <div class="dummy_choice_list_preview_client" style="display:none">
+        <div class="row pre-chat-form-fields" data-required="0">
+            <div class="col-md-12 choice_list_preview_inner_container">
+                <label class="list-items-title" for="choice_list_title_preview">Title</label>
+            </div>
+        </div>
+    </div>
+
+    <div class="dummy_dropdown_preview_client" style="display:none">
+        <div class="row pre-chat-form-fields" data-required="0">
+            <div class="col-md-12 dropdown_preview_inner_container">
+                <label for="dropdown_title_preview">Select list:</label>
+                <select class="form-control">
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="dummy_multiple_choice_preview_client" style="display:none">
+        <div class="row pre-chat-form-fields" data-required="0">
+            <div class="col-md-12 multiple_choice_list_preview_inner_container">
+                <label class="list-items-title" for="multiple_choice_list_title_preview">Title</label>
+            </div>
+        </div>
+    </div>
+
+    <template id="typingTextShow"></template>
+
+
+    <!-- end of custom fields -->
+    <script src="./client.app.min.js.download"></script>
+   
+
+
+
+
+
+<style type="text/css">body{font-size:14px;color:#676767}.light-theme-widget-body .agent-will-attend-shortly-window .chat-form-info.enabled-agent-profile, .light-theme-widget-body .agent-will-attend-shortly-window .chat-form-info {height: calc(100vh - 150px)!important;}.light-theme-window-header .topbar-icon-list li a .icon-camera-video,.light-theme-window-header .topbar-icon-list li a .icon-envelope.extend{font-size:13px}.light-theme-window-header .topbar-icon-list li a .icon-screenshare2{font-size:15px;top:1px}.light-theme-widget-body .chat-window-footer{background:0 0}#reve-chat-widget-body.light-theme-widget-body #visitor-chat-window .chat-window-headereader,#reve-chat-widget-body.light-theme-widget-body #visitor-chat-window.agent-will-attend-shortly-window .light-theme-window-header,#reve-chat-widget-body.light-theme-widget-body .chat-window-header,#reve-chat-widget-body.light-theme-widget-body .right-chat-window-header{background:#fafafa;height:58px}#reve-chat-widget-body.light-theme-widget-body .right-chat-window-header p{color:#172b43;font-size:18px;line-height:37px;font-weight:700}#reve-chat-widget-body.light-theme-widget-body #visitor-chat-window.agent-will-attend-shortly-window .light-theme-window-header .minimize_button i,#reve-chat-widget-body.light-theme-widget-body .chat-window-header .minimize_button i,#reve-chat-widget-body.light-theme-widget-body .right-chat-window-header .minimize_button i{line-height:50px!important}#reve-chat-widget-body.light-theme-widget-body #visitor-chat-window .right-chat-window-header .minimize_button i{line-height:normal!important}#reve-chat-widget-body.light-theme-widget-body #visitor-chat-window.agent-will-attend-shortly-window .right-chat-window-header{display:block;min-height:58px!important;background:#fafafa;position:static;width:100%}#reve-chat-widget-body.light-theme-widget-body #visitor-chat-window.agent-will-attend-shortly-window .light-theme-window-header{border:none}#reve-chat-widget-body.light-theme-widget-body #visitor-chat-window.agent-will-attend-shortly-window .chat-window-header{min-height:58px}.light-theme-window-header .icon-envelope:before{content:"\e91e"}.light-theme-window-header .icon-printer:before{content:"\e921"}.light-theme-window-header .icon-phone-handset:before{content:"\e920"}.light-theme-window-header .icon-camera-video:before{content:"\e91f"}.light-theme-window-header .icon-screenshare2:before{content:"\e91d"}.light-theme-window-header a:hover.tooltips span{top:36px}.light-theme-widget-body #chat-launching-window-offline .chat-form-info,.light-theme-widget-body #chat-launching-window-online .chat-form-info,.light-theme-widget-body #queue-message-window .chat-form-info{height:calc(100vh - 60px)!important;padding:17px 30px 0}.light-theme-widget-body .chat-form-info{height:calc(100vh - 170px)!important}.light-theme-widget-body .chat-form-info.enabled-agent-profile{height:calc(100vh - 170px)!important; width: 100%;flex:auto;}#reve-chat-widget-body .right-chat-window-header,#reve-chat-widget-body.light-theme-widget-body,.light-theme-widget-body #voice-panel-module,.light-theme-widget-body .chat-window-header,.light-theme-widget-body .voice-call-div{}.light-theme-widget-body .chat-form-info input[type=email],.light-theme-widget-body .chat-form-info input[type=text],.light-theme-widget-body textarea{border:none;border-radius:0;background:#f7f8fa;font-size:14px}.light-theme-widget-body .start-chat-btn-class{left:30px;right:30px}.light-theme-widget-body .submit-btn{border-radius:4px;min-height:35px}.light-theme-widget-body .msgbox{border-radius:0 14px 14px}.light-theme-widget-body .msgbox.secondbox{border-radius:14px 14px 0}.light-theme-widget-body .or_line{border-bottom:1px solid #bdc8ce}#incoming-modal-content,#modal-content,.send-email-wrapper{padding:46px 30px 46px 30px;border-radius:10px}.send-email-wrapper input{border-radius:4px!important}#incoming-modal-content button,#modal-content button{border-radius:4px;box-shadow:none;padding:8px 12px}.light-theme-widget-body .post-chat-gretting-wrapper,.light-theme-widget-body .rating-wrapper{padding:0 20px}.light-theme-widget-body .queuing-msg-wrapper img{border:none;margin:0 auto}.light-theme-widget-body #queuing-msg{line-height:22px}#post-chat-survey-form .chat-form-info{height:calc(100vh - 103px)!important}.light-theme-widget-body .icon-send{color:#bfc4ce!important}a.tooltips span{overflow:visible}.light-theme-widget-body .intl-tel-input .country-list{max-width:304px;width:305px}.light-theme-widget-body div#dept_dropdown_div::after{top:3px}body.rtl .light-theme-widget-body #visitor-chat-window .light-theme-window-header .right-chat-window-header{right:inherit !important;left:10px}body.rtl .light-theme-widget-body .topbar-icon-list li a{padding-left:0}body.rtl .light-theme-widget-body .agent-info-text{margin-right:74px}body.rtl .light-theme-widget-body .agent-info-wrapper .agent-profile-img{right:10px;left:auto}body.rtl .light-theme-widget-body .icon-send::before{transform:rotate(180deg);display:block}body.rtl .light-theme-widget-body .comment-box .text-send-btn{right:inherit;left:10px}body.rtl .light-theme-widget-body .file-attachmment{left:40px;right:inherit;top:20px}body.rtl .light-theme-widget-body .comment-box>div{float:right}body.rtl #reve-chat-widget-body.light-theme-widget-body .icons {right: 0 !important}</style></body></html>
